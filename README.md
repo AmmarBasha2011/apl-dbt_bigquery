@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة dbt_bigquery للغة APL
 
 مكتبة dbt_bigquery للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dbt`.
